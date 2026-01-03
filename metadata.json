@@ -1,0 +1,5 @@
+{
+  "name": "AI Reward Estimator",
+  "description": "A smart landing page tool that uses the Gemini API to estimate fair bounty rewards and time requirements for open-source contributions and software tasks based on code complexity and market trends.",
+  "requestFramePermissions": []
+}
